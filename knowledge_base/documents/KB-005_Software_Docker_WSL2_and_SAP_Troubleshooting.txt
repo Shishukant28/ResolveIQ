@@ -1,0 +1,10 @@
+KB-005: Docker Desktop WSL2 Error 0x80370102, SAP GUI & Corporate Proxy SSL Guide
+
+Section 1: Fixing Docker Desktop WSL2 Backend Error 0x80370102
+1. Enable 'Virtual Machine Platform' and 'Windows Subsystem for Linux' in Windows Features (optionalfeatures.exe).
+2. Run 'bcdedit /set hypervisorlaunchtype auto' in Administrator PowerShell and reboot.
+3. Run 'wsl --update' and 'wsl --shutdown', then restart Docker Desktop.
+
+Section 2: Resolving Python pip / npm SSLCertVerificationError Behind Corporate Proxy
+1. Export the ResolveIQ Root CA certificate (ResolveIQ-Enterprise-Root-CA.crt) from certmgr.msc.
+2. Configure PIP_CERT and NODE_EXTRA_CA_CERTS environment variables pointing to the corporate CA bundle.

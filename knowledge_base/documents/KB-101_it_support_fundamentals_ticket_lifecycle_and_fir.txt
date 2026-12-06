@@ -1,0 +1,25 @@
+LEVEL: BEGINNER
+PURPOSE
+Understand the service desk workflow before troubleshooting.
+
+KEY TERMS
+Incident: an unplanned interruption or reduction in quality of an IT service.
+Service request: a standard request such as software access or equipment.
+Ticket: the recorded work item used to track ownership, communication and outcome.
+Impact: how many users or business services are affected. Urgency: how quickly action is needed.
+Priority: the handling order calculated from impact and urgency under local policy.
+
+FIRST-RESPONSE CHECKLIST
+1. Read the subject and full description; do not rely on the subject alone.
+2. Confirm the requester, callback method, location, device and affected service.
+3. Ask when the issue started and whether anything changed immediately beforehand.
+4. Establish scope: one user, one team, one site, or multiple sites.
+5. Record exact error text and timestamps. Ask for a screenshot when appropriate; redact secrets.
+6. Set category, impact, urgency and priority using the organisation's matrix.
+7. Assign an owner, communicate the next update time and document every action.
+8. Resolve only after testing with the user and recording the fix.
+
+GOOD TICKET NOTES
+Write facts, timestamps, tests and outcomes. Avoid passwords, personal secrets, blame or vague notes such as “fixed”.
+
+ESCALATE when a widespread outage, suspected security incident, data loss, safety risk or high-priority service is involved. Follow the incident commander or security team's instructions.

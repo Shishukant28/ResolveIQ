@@ -1,0 +1,10 @@
+KB-006: Production PostgreSQL Connection Exhaustion, Kubernetes OOMKilled & Outlook OST Runbook
+
+Section 1: PostgreSQL FATAL: remaining connection slots are reserved for superuser
+1. Connect via PgBouncer admin console or superuser socket on db-prod-01.resolveiq.local (10.100.4.10:5432).
+2. Identify idle-in-transaction sessions using pg_stat_activity and terminate stale connections via pg_terminate_backend(pid).
+3. Scale PgBouncer transaction pool size and verify application connection pool leak metrics.
+
+Section 2: Repairing Corrupted Outlook 365 OST File & 550 5.4.1 Bounce Errors
+1. Close Outlook completely and run SCANPST.EXE against %LOCALAPPDATA%\Microsoft\Outlook\outlook.ost.
+2. If corruption persists, rename outlook.ost to outlook.ost.bak and relaunch Outlook to resynchronize from Exchange Online.

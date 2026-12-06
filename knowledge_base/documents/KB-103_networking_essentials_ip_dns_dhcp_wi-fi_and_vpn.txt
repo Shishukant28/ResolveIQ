@@ -1,0 +1,24 @@
+LEVEL: BEGINNER TO INTERMEDIATE
+PURPOSE
+Learn the basic network path and isolate common connectivity failures.
+
+CONCEPTS
+IP address identifies a device on a network. Default gateway routes traffic outside the local subnet. DNS translates names to IP addresses. DHCP leases network settings automatically. VPN creates an authenticated encrypted connection to an organisation's network.
+
+DIAGNOSTIC ORDER
+1. Check physical link or Wi-Fi association.
+2. Inspect IP address, subnet mask, gateway and DNS using ipconfig /all (Windows) or ip addr and resolvectl status (Linux).
+3. Test the gateway with ping where permitted.
+4. Test name resolution with nslookup or dig.
+5. Compare access by IP and by hostname to isolate DNS issues.
+6. For VPN, confirm internet access first, then client version, sign-in/MFA status and approved connection profile.
+7. Record exact timestamps, error codes, network name and whether the issue is site-wide.
+
+COMMON SYMPTOMS
+169.254.x.x on Windows often indicates DHCP did not provide a lease. Host reachable by IP but not name suggests DNS. VPN connected but internal app unavailable may be routing, access policy or application-side.
+
+DO NOT
+Do not expose internal IP plans publicly, bypass VPN controls, share MFA codes, or change production firewall/DNS settings without change approval.
+
+ESCALATE
+Escalate suspected routing loops, certificate failures, widespread packet loss or a site-wide outage to the network team.

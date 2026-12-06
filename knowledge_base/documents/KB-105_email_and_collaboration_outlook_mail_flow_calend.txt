@@ -1,0 +1,21 @@
+LEVEL: INTERMEDIATE
+PURPOSE
+Troubleshoot common email and collaboration problems.
+
+TRIAGE
+1. Determine if the issue is sending, receiving, search, calendar, meeting join or presence.
+2. Check whether webmail and desktop client show the same symptom.
+3. Capture the sender/recipient domain, timestamp, bounce-back text and message ID where available. Do not collect message contents unnecessarily.
+4. Check service health and known incidents before changing the client.
+
+CLIENT CHECKS
+Confirm network connectivity, account sign-in, client updates and mailbox storage. Test a new browser session for webmail if policy allows. For calendar issues, compare time zone, permissions and delegate settings.
+
+MAIL FLOW
+Use approved message-trace tools and inspect delivery status, quarantine and transport rules. Do not release suspicious messages without security review.
+
+TEAMS / MEETINGS
+Check device selection, microphone/camera permissions, client version and network quality. Test with an approved test call.
+
+ESCALATE
+Escalate organisation-wide mail-flow delays, suspected phishing, data leakage, tenant-wide service degradation or repeated authentication failures.

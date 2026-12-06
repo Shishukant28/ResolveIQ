@@ -1,0 +1,27 @@
+LEVEL: BEGINNER TO INTERMEDIATE
+PURPOSE
+A safe checklist for common Windows 10/11 workstation issues.
+
+INITIAL TRIAGE
+1. Confirm device name, Windows version, user, location and whether other users are affected.
+2. Ask for the exact symptom, start time and recent changes (updates, new peripherals or software).
+3. Check power, cables, docking station, Wi-Fi/Ethernet and monitor input.
+
+NETWORK CHECKS
+1. Confirm Airplane mode is off and the correct network is selected.
+2. Run ipconfig /all and note whether the device has a valid address and gateway.
+3. Run ping to the default gateway, then a known approved internal host.
+4. Use nslookup for an approved internal hostname to distinguish DNS from connectivity.
+5. Compare with a known-good device. Do not change DNS or proxy settings without approval.
+
+PERFORMANCE CHECKS
+1. Open Task Manager and review CPU, memory and disk utilisation.
+2. Identify the process consuming resources; capture evidence before ending a process.
+3. Check free disk space and Windows Update status.
+4. Restart only after saving user work and confirming business impact.
+
+SAFE REMEDIATION
+Use approved updates, vendor drivers and endpoint-management tools. Do not disable antivirus, firewall or device encryption to “test” a problem.
+
+ESCALATION
+Escalate recurring blue screens, suspected malware, failing storage, BitLocker recovery loops or multiple affected users. Attach event timestamps and relevant error codes.

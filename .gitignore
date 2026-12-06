@@ -1,0 +1,86 @@
+# ResolveIQ - project-specific Git ignore rules
+# Keep this file in the project root, beside README.md.
+
+# -----------------------------
+# Environment variables / secrets
+# -----------------------------
+.env
+.env.*
+!.env.example
+secrets/
+credentials/
+*.pem
+*.key
+
+# -----------------------------
+# Python backend
+# -----------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+**/venv/
+**/.venv/
+**/env/
+**/ENV/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+*.egg-info/
+
+# -----------------------------
+# React + Vite frontend
+# -----------------------------
+**/node_modules/
+frontend/dist/
+frontend/coverage/
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# -----------------------------
+# Local runtime database
+# Do not commit local ticket/user data. Recreate demo data with:
+# python scripts/seed_database.py
+# -----------------------------
+backend/resolveiq.db
+backend/*.sqlite
+backend/*.sqlite3
+
+# -----------------------------
+# Generated uploads and reports
+# -----------------------------
+storage/uploads/*
+!storage/uploads/.gitkeep
+storage/reports/*
+!storage/reports/.gitkeep
+
+# -----------------------------
+# Logs, caches, temporary files
+# -----------------------------
+*.log
+logs/
+.cache/
+tmp/
+temp/
+*.tmp
+*.bak
+
+# -----------------------------
+# Build outputs
+# -----------------------------
+build/
+dist/
+
+# -----------------------------
+# Editors and operating systems
+# -----------------------------
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.json
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini

@@ -1,0 +1,24 @@
+LEVEL: ADVANCED
+PURPOSE
+A controlled first-response checklist for cloud-hosted services and containers.
+
+OBSERVABILITY
+Correlate metrics, logs and traces using a shared time window and request/correlation ID. Review error rate, latency percentiles, saturation, availability and recent deployment markers.
+
+CLOUD TRIAGE
+1. Confirm provider region, account/project, environment and affected service.
+2. Check provider service-health notices and internal status page.
+3. Review load balancer target health, autoscaling events, quota limits, network policy and identity permissions.
+4. Compare healthy and unhealthy instances without exposing credentials or customer data.
+
+CONTAINER TRIAGE
+Use approved read-only commands such as kubectl get pods, kubectl describe pod and kubectl logs for the relevant namespace. Check readiness/liveness failures, restarts, resource limits, image version, secrets/config references and dependency health. Never print secret values into tickets.
+
+DEPLOYMENT / ROLLBACK
+Confirm change record, deployment version, blast radius and rollback criteria. Roll back only with release-owner approval and the documented procedure. Verify traffic, error rate and data integrity after rollback.
+
+RESILIENCE
+Review backup age, restore-test evidence, recovery time objective (RTO) and recovery point objective (RPO). A backup is not proven until restore has been tested.
+
+ESCALATE
+Escalate multi-zone failures, data integrity risk, exhausted quotas, security boundary changes or customer-impacting production incidents to the service owner and incident lead.

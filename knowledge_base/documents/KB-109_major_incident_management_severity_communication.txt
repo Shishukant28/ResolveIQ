@@ -1,0 +1,27 @@
+LEVEL: ADVANCED
+PURPOSE
+Coordinate high-impact incidents and reduce recurrence.
+
+MAJOR INCIDENT ACTIVATION
+1. Declare severity using the approved impact/urgency matrix.
+2. Assign incident commander, technical lead, communications lead and scribe.
+3. Create a shared timeline and one authoritative incident channel.
+4. State known impact, affected services, workaround and next update time. Mark unknowns clearly.
+
+WORKING RHYTHM
+Maintain timestamped updates: observation, action, owner, result and next step. Separate confirmed facts from hypotheses. Track dependencies and decisions. Avoid speculative root-cause statements during restoration.
+
+RESTORATION
+Prioritise safe service restoration. Use a tested workaround or rollback where authorised. Validate with monitoring and affected users before declaring recovery.
+
+POST-INCIDENT REVIEW
+Within the organisation's target window, document customer/business impact, detection timeline, contributing factors, what worked, what failed and measurable corrective actions with owners and due dates. Use blameless language.
+
+RCA AND PROBLEM MANAGEMENT
+Distinguish trigger from root/contributing causes. Use evidence, timelines and change history. Track permanent fixes separately from temporary workarounds. Review repeat incidents and known errors.
+
+METRICS
+Track mean time to acknowledge (MTTA), mean time to restore (MTTR), recurrence rate, SLA attainment, change failure rate and action-item closure.
+
+SECURITY / PRIVACY
+Follow legal, regulatory and internal notification requirements. Share only approved information with stakeholders.

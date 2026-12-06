@@ -1,0 +1,27 @@
+LEVEL: INTERMEDIATE
+PURPOSE
+Perform safe first-line Linux server diagnostics.
+
+BASELINE
+Record hostname, environment (development/test/production), time zone, recent change and business service. Confirm maintenance window and access approval.
+
+HEALTH CHECKS
+- uptime and top: load and process activity.
+- free -h: memory availability.
+- df -h and df -i: filesystem space and inode usage.
+- systemctl status SERVICE: service state.
+- journalctl -u SERVICE --since '30 minutes ago': relevant service logs.
+- ss -lntp: listening TCP sockets (use approved privilege level).
+
+SAFE WORKFLOW
+1. Capture baseline output before making changes.
+2. Check logs around the reported timestamp.
+3. Verify dependencies, disk space, certificate expiry and recent deployments.
+4. Restart a service only with change/incident authority and after impact assessment.
+5. Validate health endpoint, logs and user-facing function after remediation.
+
+PERMISSIONS
+Use least privilege. Avoid chmod -R 777, broad ownership changes or editing production config without peer review and backup.
+
+ESCALATE
+Escalate kernel panic, filesystem corruption, repeated OOM kills, unknown privileged processes or production-wide degradation.

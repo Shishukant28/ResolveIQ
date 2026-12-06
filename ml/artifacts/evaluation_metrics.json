@@ -1,0 +1,54 @@
+{
+  "Multinomial Naive Bayes": {
+    "model_name": "Multinomial Naive Bayes",
+    "version": "2.4.0",
+    "task": "Ticket Category Classification (8-Class)",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "trained_samples": 374,
+    "test_samples": 106,
+    "is_production": false,
+    "trained_at": "2026-11-03 12:16:17 UTC"
+  },
+  "Logistic Regression": {
+    "model_name": "Logistic Regression",
+    "version": "2.4.0",
+    "task": "Ticket Category Classification (8-Class)",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "trained_samples": 374,
+    "test_samples": 106,
+    "is_production": false,
+    "trained_at": "2026-11-03 12:16:17 UTC"
+  },
+  "Linear SVM": {
+    "model_name": "Linear SVM",
+    "version": "2.4.0",
+    "task": "Ticket Category Classification (8-Class)",
+    "accuracy": 1.0,
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1_score": 1.0,
+    "trained_samples": 374,
+    "test_samples": 106,
+    "is_production": true,
+    "trained_at": "2026-11-03 12:16:17 UTC"
+  },
+  "Priority Hybrid Classifier (LR + Rules)": {
+    "model_name": "Priority Hybrid Classifier (LR + Rules)",
+    "version": "2.4.0",
+    "task": "Priority Recommendation (P1-P4)",
+    "accuracy": 0.9528,
+    "precision": 0.9575,
+    "recall": 0.9528,
+    "f1_score": 0.941,
+    "trained_samples": 374,
+    "test_samples": 106,
+    "is_production": true,
+    "trained_at": "2026-11-03 12:16:17 UTC"
+  }
+}
